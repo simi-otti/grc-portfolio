@@ -1,0 +1,19 @@
+Amara's bakery: risk register,,,,,,,,,,,,,,,
+Fill the blue cells. Grey headers calculate by themselves. Rows R01 and R02 are worked examples.,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Who and what,,,Before controls,,,,,,Controls and after,,,,Decision and checks,,
+,,,,,,,,,,,,,,,
+Risk ID,"Risk statement (Because of ..., ... could happen, leading to ...)",Owner,Events per year,Loss: minimum,Loss: most likely,Loss: maximum,Loss per event (calculated),Annual loss before controls (calculated),Controls in place,Frequency cut by controls,Impact cut by controls,Annual loss after controls (calculated),Appetite status (calculated),Treatment decision,Input check (calculated)
+R01,"Because staff use weak passwords, an attacker could guess one and get into the online shop admin, leading to stolen customer details, changed orders and a messy clean-up.",Amara,0.5,800,"4,000","30,000","7,800","3,900",MFA switched on for the shop admin and email.,60%,0%,"1,560",Green: within appetite,Mitigate,OK
+R02,"Because the shop host has no backup plan, an outage on a busy Saturday could stop online orders, leading to lost sales and annoyed regulars.",Amara,1.5,300,"1,500","6,000","2,050","3,075",None yet.,0%,0%,"3,075",Amber: above appetite,Mitigate,OK
+R03,"Because the online orders go through one payment provider, their system could go down leading to loss of sales.",Amara,2,300,600,"1,200",650,"1,300",Provider's contract/service credits covering the losses,0%,20%,"1,040",Green: within appetite,Transfer,OK
+R04,"Because Amara does not check supplier invoices against her orders, scammers could send her a fake invoice leading to her paying money into the wrong account.",Amara,2,300,"1,500","5,000","1,883","3,767",Invoices are checked against orders before payment. Any change to a supplier's bank details is confirmed by phoning the supplier on a number already on file.,70%,0%,"1,130",Green: within appetite,Mitigate,OK
+R05,"Because Amara's loyalty app stores customers' full dates of birth, a hacker who breaks into the app could steal them, leading to identity fraud risk for customers, a privacy breach report and lost trust.",Amara,0.5,200,800,"4,000","1,233",617,"App collects birth month only, not the full date",0%,50%,308,Green: within appetite,Mitigate,OK
+R06,"Because the shop's laptop holds orders and recipe files with no offline backup, ransomware could lock the files leading to days of lost sales.",Amara,0.5,"3,000","12,000","50,000","16,833","8,417",Automatic updates and daily offline backup,25%,60%,"2,525",Amber: above appetite,Mitigate,OK
+R07,,,,,,,,,,,,,,,
+R08,,,,,,,,,,,,,,,
+R09,,,,,,,,,,,,,,,
+R10,,,,,,,,,,,,,,,
+R11,,,,,,,,,,,,,,,
+R12,,,,,,,,,,,,,,,
